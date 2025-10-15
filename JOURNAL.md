@@ -22,3 +22,12 @@ and also
 
 And also i have to work on its noice making  
 
+## 10/15/2025 - assembled the frame and motors , worked on code of rpi 5  
+
+i buyed an hexacopter frame and assembled it with screws and screwdriver then installed motors on it 
+then after it i cutted the plugs of ESC and then i solded half of it to PDB ( power distribution board ) 
+then after it i worked on python trash detaction and person detaction code and completed half of it ![Screenshot 2025-05-16 145759.png](https://blueprint.hackclub.com/user-attachments/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MjM0MywicHVyIjoiYmxvYl9pZCJ9fQ==--7af0664e057470f8a0469c89937d9f14d77951a0/Screenshot%202025-05-16%20145759.png)
+...
+it took me 3 days break by break and ![Screenshot 2025-01-19 082542.png](https://blueprint.hackclub.com/user-attachments/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MjM0NCwicHVyIjoiYmxvYl9pZCJ9fQ==--1e31e78bb30190fb81dcade61a22dc0e32302711/Screenshot%202025-01-19%20082542.png)
+  
+
